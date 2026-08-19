@@ -1,0 +1,50 @@
+{
+  "A100": {
+    "US-East Virginia": 3.67,
+    "US-West Oregon": 3.67,
+    "EU-West Ireland": 4.10,
+    "EU-North Sweden": 4.20,
+    "Asia-Tokyo": 4.50,
+    "Asia-Mumbai": 3.80
+  },
+  "H100": {
+    "US-East Virginia": 8.50,
+    "US-West Oregon": 8.50,
+    "EU-West Ireland": 9.20,
+    "EU-North Sweden": 9.40,
+    "Asia-Tokyo": 10.00,
+    "Asia-Mumbai": 8.80
+  },
+  "V100": {
+    "US-East Virginia": 2.48,
+    "US-West Oregon": 2.48,
+    "EU-West Ireland": 2.80,
+    "EU-North Sweden": 2.90,
+    "Asia-Tokyo": 3.10,
+    "Asia-Mumbai": 2.60
+  },
+  "T4": {
+    "US-East Virginia": 0.76,
+    "US-West Oregon": 0.76,
+    "EU-West Ireland": 0.85,
+    "EU-North Sweden": 0.88,
+    "Asia-Tokyo": 0.95,
+    "Asia-Mumbai": 0.80
+  },
+  "L4": {
+    "US-East Virginia": 0.81,
+    "US-West Oregon": 0.81,
+    "EU-West Ireland": 0.90,
+    "EU-North Sweden": 0.93,
+    "Asia-Tokyo": 1.00,
+    "Asia-Mumbai": 0.85
+  },
+  "RTX4090": {
+    "US-East Virginia": 1.50,
+    "US-West Oregon": 1.50,
+    "EU-West Ireland": 1.70,
+    "EU-North Sweden": 1.75,
+    "Asia-Tokyo": 1.90,
+    "Asia-Mumbai": 1.60
+  }
+}

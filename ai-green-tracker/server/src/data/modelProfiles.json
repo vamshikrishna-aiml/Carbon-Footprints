@@ -1,0 +1,142 @@
+{
+  "GPT-4": {
+    "parametersBillion": 1800,
+    "category": "large",
+    "utilization": {
+      "A100": 0.85,
+      "H100": 0.80,
+      "V100": 0.95,
+      "T4": 0.98,
+      "L4": 0.92,
+      "RTX4090": 0.88
+    },
+    "tokensPerSecond": {
+      "A100": 30,
+      "H100": 55,
+      "V100": 12,
+      "T4": 5,
+      "L4": 18,
+      "RTX4090": 35
+    }
+  },
+  "GPT-3.5": {
+    "parametersBillion": 175,
+    "category": "medium",
+    "utilization": {
+      "A100": 0.55,
+      "H100": 0.45,
+      "V100": 0.70,
+      "T4": 0.80,
+      "L4": 0.65,
+      "RTX4090": 0.50
+    },
+    "tokensPerSecond": {
+      "A100": 90,
+      "H100": 150,
+      "V100": 45,
+      "T4": 20,
+      "L4": 60,
+      "RTX4090": 100
+    }
+  },
+  "Llama-70B": {
+    "parametersBillion": 70,
+    "category": "large",
+    "utilization": {
+      "A100": 0.75,
+      "H100": 0.70,
+      "V100": 0.90,
+      "T4": 0.95,
+      "L4": 0.85,
+      "RTX4090": 0.78
+    },
+    "tokensPerSecond": {
+      "A100": 40,
+      "H100": 75,
+      "V100": 18,
+      "T4": 8,
+      "L4": 25,
+      "RTX4090": 45
+    }
+  },
+  "Llama-7B": {
+    "parametersBillion": 7,
+    "category": "small",
+    "utilization": {
+      "A100": 0.30,
+      "H100": 0.25,
+      "V100": 0.45,
+      "T4": 0.60,
+      "L4": 0.40,
+      "RTX4090": 0.30
+    },
+    "tokensPerSecond": {
+      "A100": 200,
+      "H100": 350,
+      "V100": 100,
+      "T4": 50,
+      "L4": 130,
+      "RTX4090": 220
+    }
+  },
+  "Gemini-Pro": {
+    "parametersBillion": 500,
+    "category": "large",
+    "utilization": {
+      "A100": 0.80,
+      "H100": 0.75,
+      "V100": 0.92,
+      "T4": 0.96,
+      "L4": 0.88,
+      "RTX4090": 0.82
+    },
+    "tokensPerSecond": {
+      "A100": 35,
+      "H100": 60,
+      "V100": 15,
+      "T4": 6,
+      "L4": 22,
+      "RTX4090": 38
+    }
+  },
+  "Mistral-7B": {
+    "parametersBillion": 7,
+    "category": "small",
+    "utilization": {
+      "A100": 0.28,
+      "H100": 0.22,
+      "V100": 0.42,
+      "T4": 0.55,
+      "L4": 0.38,
+      "RTX4090": 0.28
+    },
+    "tokensPerSecond": {
+      "A100": 220,
+      "H100": 380,
+      "V100": 110,
+      "T4": 55,
+      "L4": 140,
+      "RTX4090": 240
+    }
+  },
+  "Claude-3-Opus": {
+    "parametersBillion": 1000,
+    "category": "large",
+    "utilization": {
+      "A100": 0.82,
+      "H100": 0.78,
+      "V100": 0.93,
+      "T4": 0.97,
+      "L4": 0.90,
+      "RTX4090": 0.85
+    },
+    "tokensPerSecond": {
+      "A100": 28,
+      "H100": 50,
+      "V100": 10,
+      "T4": 4,
+      "L4": 16,
+      "RTX4090": 32
+    }
+  }
+}

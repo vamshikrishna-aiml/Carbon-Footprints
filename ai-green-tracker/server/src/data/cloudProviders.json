@@ -1,0 +1,44 @@
+{
+  "AWS": {
+    "name": "Amazon Web Services",
+    "instances": {
+      "A100": { "instanceType": "p4d.24xlarge", "hourlyRate": 32.77, "gpusPerInstance": 8, "perGpuHourly": 4.10 },
+      "H100": { "instanceType": "p5.48xlarge", "hourlyRate": 98.32, "gpusPerInstance": 8, "perGpuHourly": 12.29 },
+      "V100": { "instanceType": "p3.2xlarge", "hourlyRate": 3.06, "gpusPerInstance": 1, "perGpuHourly": 3.06 },
+      "T4": { "instanceType": "g4dn.xlarge", "hourlyRate": 0.526, "gpusPerInstance": 1, "perGpuHourly": 0.526 },
+      "L4": { "instanceType": "g6.xlarge", "hourlyRate": 0.805, "gpusPerInstance": 1, "perGpuHourly": 0.805 },
+      "RTX4090": { "instanceType": "N/A (use g5)", "hourlyRate": 1.006, "gpusPerInstance": 1, "perGpuHourly": 1.006 }
+    },
+    "reservedDiscount1yr": 0.35,
+    "reservedDiscount3yr": 0.55,
+    "spotDiscount": 0.70
+  },
+  "GCP": {
+    "name": "Google Cloud Platform",
+    "instances": {
+      "A100": { "instanceType": "a2-highgpu-1g", "hourlyRate": 3.67, "gpusPerInstance": 1, "perGpuHourly": 3.67 },
+      "H100": { "instanceType": "a3-highgpu-1g", "hourlyRate": 8.50, "gpusPerInstance": 1, "perGpuHourly": 8.50 },
+      "V100": { "instanceType": "n1-standard-8 + V100", "hourlyRate": 2.48, "gpusPerInstance": 1, "perGpuHourly": 2.48 },
+      "T4": { "instanceType": "n1-standard-4 + T4", "hourlyRate": 0.76, "gpusPerInstance": 1, "perGpuHourly": 0.76 },
+      "L4": { "instanceType": "g2-standard-4", "hourlyRate": 0.81, "gpusPerInstance": 1, "perGpuHourly": 0.81 },
+      "RTX4090": { "instanceType": "N/A", "hourlyRate": 1.50, "gpusPerInstance": 1, "perGpuHourly": 1.50 }
+    },
+    "reservedDiscount1yr": 0.37,
+    "reservedDiscount3yr": 0.55,
+    "spotDiscount": 0.65
+  },
+  "Azure": {
+    "name": "Microsoft Azure",
+    "instances": {
+      "A100": { "instanceType": "NC96ads_A100_v4", "hourlyRate": 32.77, "gpusPerInstance": 4, "perGpuHourly": 8.19 },
+      "H100": { "instanceType": "ND96isr_H100_v5", "hourlyRate": 98.32, "gpusPerInstance": 8, "perGpuHourly": 12.29 },
+      "V100": { "instanceType": "NC6s_v3", "hourlyRate": 3.06, "gpusPerInstance": 1, "perGpuHourly": 3.06 },
+      "T4": { "instanceType": "NC4as_T4_v3", "hourlyRate": 0.526, "gpusPerInstance": 1, "perGpuHourly": 0.526 },
+      "L4": { "instanceType": "NCs_v4 (L4)", "hourlyRate": 0.85, "gpusPerInstance": 1, "perGpuHourly": 0.85 },
+      "RTX4090": { "instanceType": "N/A", "hourlyRate": 1.50, "gpusPerInstance": 1, "perGpuHourly": 1.50 }
+    },
+    "reservedDiscount1yr": 0.36,
+    "reservedDiscount3yr": 0.56,
+    "spotDiscount": 0.60
+  }
+}

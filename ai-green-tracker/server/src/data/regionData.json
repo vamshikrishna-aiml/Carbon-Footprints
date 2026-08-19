@@ -1,0 +1,44 @@
+{
+  "US-East Virginia": {
+    "zone": "US-VA",
+    "country": "United States",
+    "fallbackCarbonIntensity": 380,
+    "electricityRate": 0.07,
+    "pue": 1.2
+  },
+  "US-West Oregon": {
+    "zone": "US-NW",
+    "country": "United States",
+    "fallbackCarbonIntensity": 120,
+    "electricityRate": 0.05,
+    "pue": 1.1
+  },
+  "EU-West Ireland": {
+    "zone": "IE",
+    "country": "Ireland",
+    "fallbackCarbonIntensity": 290,
+    "electricityRate": 0.12,
+    "pue": 1.2
+  },
+  "EU-North Sweden": {
+    "zone": "SE-SE1",
+    "country": "Sweden",
+    "fallbackCarbonIntensity": 20,
+    "electricityRate": 0.06,
+    "pue": 1.1
+  },
+  "Asia-Tokyo": {
+    "zone": "JP-TK",
+    "country": "Japan",
+    "fallbackCarbonIntensity": 470,
+    "electricityRate": 0.15,
+    "pue": 1.3
+  },
+  "Asia-Mumbai": {
+    "zone": "IN-WE",
+    "country": "India",
+    "fallbackCarbonIntensity": 700,
+    "electricityRate": 0.08,
+    "pue": 1.4
+  }
+}
